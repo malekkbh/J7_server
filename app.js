@@ -2,10 +2,12 @@ const express = require("express");
 var cors = require("cors");
 const mongoose = require("mongoose");
 const { createUser } = require("./api/controllers/user.controller");
+const Router = require("./api/routes/Router");
 
 const app = express();
 app.use(express.json());
 app.use(cors());
+app.use('/' , Router)
 
 const mongoURL = "mongodb+srv://malek:123456780@cluster0.arfg9nu.mongodb.net/"
 
