@@ -45,6 +45,5 @@ app.post("/order", (req, res) => {
   });
 });
 
-app.post('/createUser' , createUser)
 
 module.exports = app;
